@@ -1,6 +1,6 @@
 /* Keeps a copy of the game on the device, so that it opens without internet.
    Online, it always asks the site for the newest version first. */
-const PREFIX='listening-dragon-',CACHE=PREFIX+'69227a1314';
+const PREFIX='listening-dragon-',CACHE=PREFIX+'d413ce7801';
 const FILES=['./','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 // Other sites of the same GitHub user share this storage, so only remove this game's old copies.

@@ -1,6 +1,6 @@
 # The Listening Dragon
 
-A fantasy adventure game that teaches the basics of cryptography. It runs entirely in the browser.
+A fantasy adventure game that teaches cryptography in seven levels. It runs entirely in the browser.
 
 ## Publish it on GitHub Pages
 
@@ -25,5 +25,5 @@ Upload the new files over the old ones. The site rebuilds by itself.
 
 - To play without a website, open `index.html` in a browser.
 - Progress is saved only in the player's own browser. There are no accounts, tracking or outside downloads.
-- The lessons and questions are in `index.html`, in the block that starts with `TOPIC`.
+- The game has seven levels, a shop and a choice of level on the home screen.
 - The embedded fonts use the SIL Open Font License. See `FONT-LICENSES.txt`.

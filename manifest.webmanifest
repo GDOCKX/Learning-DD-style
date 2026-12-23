@@ -1,7 +1,7 @@
 {
   "name": "The Listening Dragon",
   "short_name": "Dragon",
-  "description": "A fantasy adventure game that teaches the basics of cryptography.",
+  "description": "A fantasy adventure game that teaches cryptography in seven levels.",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
